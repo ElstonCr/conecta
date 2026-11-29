@@ -6,7 +6,7 @@ Rails API backend for Conecta.
 
 ## Stack
 
-Ruby 4.0.2, Rails 8.1 (API only), PostgreSQL, Solid Queue / Cache / Cable.
+Ruby 4.0.10, Rails 8.1 (API only), PostgreSQL, Solid Queue / Cache / Cable.
 
 ## Setup
 
