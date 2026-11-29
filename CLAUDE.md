@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Conecta is a Rails 8.1 **API-only** backend (Ruby 4.0.2 via `mise.toml`, PostgreSQL, Solid Queue/Cache/Cable). A separate frontend calls it; the default CORS origin is `http://localhost:5173` (Vite).
+Conecta is a Rails 8.1 **API-only** backend (Ruby 4.0.10 via `mise.toml`, PostgreSQL, Solid Queue/Cache/Cable). A separate frontend calls it; the default CORS origin is `http://localhost:5173` (Vite).
 
 ## Commands
 
