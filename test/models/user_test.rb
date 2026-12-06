@@ -62,4 +62,25 @@ class UserTest < ActiveSupport::TestCase
 
     assert_predicate user.generate_token_for(:api_auth), :present?
   end
+
+  test "user with invalid email" do
+    user = User.new(name: "testUser1", email: "test", password: "password123")
+    user.valid?
+
+    assert_includes user.errors[:email], "is invalid"
+  end
+
+  test "blank email is invalid" do
+    user = User.new(name: "testUser2", email: "", password: "password123")
+    user.valid?
+
+    assert_includes user.errors[:email], "can't be blank"
+  end
+
+  test "valid email format" do
+    user = User.new(name: "testUser", email: "test@example.com", password: "password123")
+    user.valid?
+
+    assert_not_includes user.errors[:email], "is invalid"
+  end
 end
